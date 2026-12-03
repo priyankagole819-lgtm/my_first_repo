@@ -1,4 +1,6 @@
 x = int(input("Pehla number:"))
-y = int(input("Dusra number:"))
-print = (x + y)
+y =int(input("Dusra number:"))
+print(x+y)
+
+
 
